@@ -10515,5 +10515,6 @@
       "stage": "market",
       "error": "stock_zh_a_daily 已在 1.20.46 更名为 stock_zh_a_hist_sina，请改用 ak.stock_zh_a_hist_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_zh_a_hist_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
     }
-  ]
+  ],
+  "news_updated_at": "2026-12-27 15:09:49+0800"
 }
